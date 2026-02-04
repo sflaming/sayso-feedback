@@ -1,4 +1,6 @@
-# sayso-feedback
-A feedback channel for SaySo.now
+# SaySo feedback
+Help centre and feedback channel for [SaySo](sayso.now).
 
-Hi! If you have feedback for [SaySo](sayso.now), you've found the right place. 
+Hi, there! Thank you for you foundational interest in SaySo, a resource that aspires to help you write effective letters about the issues that matter most to you. 
+
+If you have feedback about the service, you've found the right place. Please use the Issues tab in this repo to report any feature requests or bugs you encounter with the site.
